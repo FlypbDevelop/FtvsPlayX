@@ -1,0 +1,6 @@
+{
+  "name": "FtvsPlay",
+  "description": "Aplicativo premium de IPTV e streaming com catálogo de canais ao vivo, filmes, séries e controle administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
